@@ -82,6 +82,37 @@ for real-world business challenges.
 
 ---
 
+## 🚀 Featured Portfolio Projects
+
+### [DomainAtlas — Adaptive Multi-Agent AI System](https://github.com/Aakanksha909/domainatlas-multi-agent-system)
+
+[![Tests](https://github.com/Aakanksha909/domainatlas-multi-agent-system/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Aakanksha909/domainatlas-multi-agent-system/actions/workflows/tests.yml)
+
+An intelligent conversational AI workspace featuring
+dynamic domain-based agent routing, independent RAG
+pipelines, parallel specialist execution, and
+conditional response synthesis.
+
+**Engineering Highlights:**
+
+- Dynamic selection of four specialized domain agents
+- Hybrid retrieval and adaptive Top-K search
+- Persistent conversational memory
+- Embedding caching and citation validation
+- Interactive agent observability dashboard
+- 43 locally passed automated tests and GitHub Actions CI
+
+**Tech Stack:** Python · FastAPI · OpenAI · RAG · SQLite · Pytest · Docker
+
+[Explore Repository](https://github.com/Aakanksha909/domainatlas-multi-agent-system) |
+[View Application](https://github.com/Aakanksha909/domainatlas-multi-agent-system/blob/main/assets/dashboard.png)
+
+*Independent AI-assisted portfolio project using synthetic data.
+Offline functionality tested; live OpenAI validation pending.*
+
+---
+
+
 ## 🚀 Selected Enterprise Projects
 
 | Project | Engineering Highlights |
