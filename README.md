@@ -25,8 +25,8 @@ Multi-Agent Architectures and Python.
 ## 👩‍💻 About Me
 
 I am a Generative AI Engineer with professional experience
-as an Associate AI Engineer in Research & Development (R&D)
-at Geo Climate Risk Solutions Pvt. Ltd.
+as an Associate AI Engineer in Research & Development (R&D).
+
 
 My expertise lies in designing and developing enterprise-grade
 AI solutions using Large Language Models (LLMs),
