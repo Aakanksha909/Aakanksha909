@@ -1,16 +1,127 @@
-## Hi there 👋
 
-<!--
-**Aakanksha909/Aakanksha909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Aakanksha Puripanda</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Generative AI Engineer | LLM Engineer | Python Backend Developer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+Building intelligent systems with LLMs, RAG,
+Multi-Agent Architectures and Python.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aakanksha-puripanda-142700221">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:aakankshapuripanda@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+
+## 👩‍💻 About Me
+
+I am a Generative AI Engineer with professional experience
+as an Associate AI Engineer in Research & Development (R&D)
+at Geo Climate Risk Solutions Pvt. Ltd.
+
+My expertise lies in designing and developing enterprise-grade
+AI solutions using Large Language Models (LLMs),
+Multi-Agent Systems, Retrieval-Augmented Generation (RAG),
+and scalable Python backend architectures.
+
+- 🔬 Professional experience in AI Research & Development.
+- 🤖 Developed 7+ enterprise conversational AI assistants.
+- 🧠 Worked on 3+ multi-agent AI systems.
+- ⚙️ Owned end-to-end AI module architecture, development,
+  and delivery.
+- 📊 Worked on semantic retrieval, embedding optimization,
+  contextual memory, and LLM cost optimization.
+- 🎓 B.Tech in Artificial Intelligence and Data Science.
+
+I am passionate about transforming AI research and emerging
+technologies into practical, scalable, and reliable solutions
+for real-world business challenges.
+
+
+---
+
+## 🛠️ Technical Stack
+
+### Generative AI & LLM Engineering
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LLM](https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![Agents](https://img.shields.io/badge/Multi_Agent_Systems-0891B2?style=for-the-badge)
+
+### Backend Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### Databases & Vector Search
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-5B21B6?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+### Developer Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge)
+
+---
+
+## 🚀 Selected Enterprise Projects
+
+| Project | Engineering Highlights |
+|---|---|
+| Multi-Agent ESG Intelligence System | Intelligent query routing, domain-specific RAG and response synthesis |
+| Lake Assessment AI Assistant | Conversational AI, semantic retrieval and session management |
+| Pipeline Risk Analysis AI | Dual-RAG architecture, adaptive Top-K retrieval and context compression |
+| BOQ AI Agent | FAISS-based retrieval and intelligent cost estimation |
+| Digital Will Management System | Django REST APIs, JWT authentication and relational databases |
+
+> These projects represent my professional engineering
+> experience. Proprietary code and confidential client
+> data are not publicly disclosed.
+
+---
+
+## 🧠 Core Engineering Competencies
+
+- Multi-Agent Architecture and Orchestration
+- Retrieval-Augmented Generation
+- Semantic Search and Vector Embeddings
+- Intelligent Query Routing
+- Prompt Engineering and Optimization
+- Conversational Context and Memory Management
+- Embedding Caching and Context Compression
+- LLM Token and Cost Optimization
+- REST API Design and Backend Development
+
+---
+
+## 🎯 Current Focus
+
+- Advanced RAG Architectures
+- Agentic AI Systems
+- LLM Evaluation and Observability
+- Scalable AI Backend Engineering
+- Production AI Reliability and Optimization
+
+---
+
+<p align="center">
+  <i>Engineering intelligent systems for real-world problems.</i>
+</p>
