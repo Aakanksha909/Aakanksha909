@@ -111,7 +111,7 @@ conditional response synthesis.
 Offline functionality tested; live OpenAI validation pending.*
 
 ---
-### MetricTrace — Conversational Operations Analytics Assistant
+### [MetricTrace — Conversational Operations Analytics Assistant](https://github.com/Aakanksha909/metrictrace-operations-chatbot)
 
 ![Tests](https://github.com/Aakanksha909/metrictrace-operations-chatbot/actions/workflows/tests.yml/badge.svg)
 
@@ -133,7 +133,7 @@ contextual memory, and evidence-grounded metric analysis.
 **Tech Stack:** Python · FastAPI · OpenAI · RAG ·
 SQLite · BM25 · Pytest · Docker
 
-[Explore Repository](https://github.com/Aakanksha909/metrictrace-operations-chatbot)
+[Explore Repository](https://github.com/Aakanksha909/metrictrace-operations-chatbot) | [View Application](https://github.com/Aakanksha909/metrictrace-operations-chatbot/blob/main/assets/dashboard.png)
 
 *Independent AI-assisted portfolio project using synthetic
 business data. Offline functionality and CI validated.*
