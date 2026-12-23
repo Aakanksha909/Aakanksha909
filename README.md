@@ -170,6 +170,44 @@ validated; live OpenAI validation pending.*
 
 
 ---
+
+---
+
+### [InfraPlan — IT Procurement Planning & Optimization](https://github.com/Aakanksha909/infraplan-ai)
+
+![Tests](https://github.com/Aakanksha909/infraplan-ai/actions/workflows/tests.yml/badge.svg)
+
+An evidence-grounded procurement planning workspace combining
+hybrid RAG, mathematical optimization and supplier risk
+analysis to generate compatible, budget-constrained IT
+infrastructure plans.
+
+**Engineering Highlights:**
+
+- Hybrid retrieval using FAISS and BM25
+- Structured requirement extraction and validation
+- Integer constraint optimization using OR-Tools CP-SAT
+- Economy, balanced, performance and resilient plans
+- Buy, upgrade and reuse allocation strategies
+- Three-year total cost of ownership modelling
+- Supplier disruption simulation and minimum-change replanning
+- Independent plan verification and source-backed decision audit
+- Excel quotation ingestion and procurement report export
+- 82 automated tests and 25 offline evaluation checks
+- Successful browser testing and GitHub Actions CI
+
+**Tech Stack:** Python · FastAPI · OpenAI · FAISS ·
+OR-Tools · SciPy · Pydantic · SQLite · OpenPyXL ·
+Pytest · Playwright · Docker
+
+[Explore Repository](https://github.com/Aakanksha909/infraplan-ai) | [View Application](https://github.com/Aakanksha909/infraplan-ai/blob/main/assets/dashboard.png)
+
+*Independent AI-assisted portfolio project using synthetic
+Indian procurement data. Native retrieval, optimization
+and offline functionality validated. Live OpenAI validation
+pending.*
+
+---
 ## 🚀 Selected Enterprise Projects
 
 | Project | Engineering Highlights |
