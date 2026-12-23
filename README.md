@@ -138,7 +138,38 @@ SQLite · BM25 · Pytest · Docker
 *Independent AI-assisted portfolio project using synthetic
 business data. Offline functionality and CI validated.*
 
+---
+### [ClaimLens — Dual-RAG Claims Review Workspace](https://github.com/Aakanksha909/claimlens-dual-rag)
 
+![Tests](https://github.com/Aakanksha909/claimlens-dual-rag/actions/workflows/tests.yml/badge.svg)
+
+An insurance claims review workspace that independently
+retrieves policy clauses and claim records, combining
+evidence to support human reviewers.
+
+**Engineering Highlights:**
+
+- Independent policy and claims RAG pipelines
+- Intelligent query routing and adaptive Top-K retrieval
+- Version-aware embedding caching
+- Context compaction and budget enforcement
+- Cross-source evidence analysis and citations
+- Claim-specific conversational memory
+- Django REST APIs and retrieval diagnostics
+- 52 automated tests and 21 offline evaluation checks
+- Successful Django browser testing and GitHub Actions CI
+
+**Tech Stack:** Python · Django REST Framework · OpenAI ·
+RAG · SQLite · Pytest · Playwright · Docker
+
+[Explore Repository](https://github.com/Aakanksha909/claimlens-dual-rag) | [View Application](https://github.com/Aakanksha909/claimlens-dual-rag/blob/main/assets/dashboard.png)
+
+*Independent AI-assisted portfolio project using synthetic
+Indian insurance data. Offline functionality and CI
+validated; live OpenAI validation pending.*
+
+
+---
 ## 🚀 Selected Enterprise Projects
 
 | Project | Engineering Highlights |
